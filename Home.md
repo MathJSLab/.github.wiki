@@ -1,1 +1,1 @@
-Welcome to the MathJSLab organizatio wiki.
+Welcome to the MathJSLab organization wiki.
